@@ -1,0 +1,10 @@
+1. It appears to be "praxist", a platform that runs autonomous AI research agents (Claude/Codex SDK based) in experiment loops, with an experiment scheduler, GPU allocation, findings/frontier stores, and usage telemetry. (inferred from community names only)
+2. unsure (possibly the RunPod Pod Management / S3 hooks area, but no folder names are given)
+3. unsure (possibly the Product Usage Observer / Product Usage CLI area, but no folder names are given)
+4. unsure (possibly Claude SDK Runtime / Codex SDK Runtime, but the view does not name add-on families)
+5. unsure (possibly Tool Server Factories / Tool Server Registry, but the view does not name add-on families)
+6. unsure
+7. unsure
+8. unsure (possibly a rocket controller PPO task, but not confirmed)
+9. unsure (a Task Spec Configuration / Task Spec Entrypoints area exists, but no file is named)
+10. unsure (a User Agreement CLI exists, but no file is named)

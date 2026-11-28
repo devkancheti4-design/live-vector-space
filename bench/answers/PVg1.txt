@@ -1,0 +1,10 @@
+1. An autonomous AI research-agent system (praxist) that runs experiments on GPUs via a scheduler, with Claude and Codex agents, and records findings in a frontier store and research memory.
+2. unsure
+3. Probably the product usage folder (Product Usage Observer / Product Usage CLI), exact name unsure
+4. The SDK runtime family (Claude SDK Runtime, Codex SDK Runtime)
+5. The tool servers family (tool server factories, system tools, memory tools, web search, literature lookup)
+6. unsure
+7. unsure
+8. A rocket controller (PPO reinforcement learning) example task
+9. unsure
+10. unsure

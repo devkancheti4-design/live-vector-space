@@ -236,3 +236,71 @@ it asks for. What the map adds is the whole codebase at once: from 4.6 KB of map
 architecture questions, against 34/100 for the same bytes of raw code (table above).
 
 **Limits.** Two codebases, one model, Python only, five sets per condition.
+
+## Head-to-head with graphify (28 Nov 2026)
+
+[graphify](https://github.com/Graphify-Labs/graphify) (PyPI `graphifyy` 0.9.122) turns a codebase into a
+knowledge graph that coding agents query. It got the same question sets, the same model and the same
+grading script as lvs. Everything is in [`bench/h2h/`](bench/h2h/); `python3 bench/h2h/summarize_h2h.py`
+regrades it.
+
+**Setup.**
+- **Graphs:** `graphify extract <repo> --code-only` (tree-sitter, no LLM).
+  - reef: 31,679 nodes and 105,590 edges in 27 s. PRAXIST: 13,702 nodes in 14 s.
+  - The communities were named with graphify's own labeling prompt, answered by Claude, as graphify's
+    Claude Code skill does (482 + 419 names, in `bench/h2h/labels_*.json`).
+- **graphify arm (10 runs):**
+  - Tools: graphify's `query`, `explain`, `path`, `affected` and `god-nodes`, its `GRAPH_REPORT.md`, and
+    reading the source files the graph points to.
+  - No grep, find or ls.
+- **Report view (10 runs):** the first 4.6 KB of `GRAPH_REPORT.md`, the same number of bytes as the map view.
+- **lvs:** the 10 map + lookups runs from the 66-run bench. Two fresh re-runs scored 47/48 and 47/48, against
+  46 and 48, so the model hadn't drifted.
+- **Model:** every run was a fresh Claude Sonnet 5.5 agent (`claude-sonnet-5-5`).
+
+**Exact facts (the 48-question sets).**
+
+| | lvs (map + lookups) | graphify (graph + file reads) |
+|---|---|---|
+| Right | **468/480 (97.5%, 95.7–98.6%)** | 453/480 (94.4%, 91.9–96.1%) |
+| Hand-written (architecture, details) | **190/190** | 187/190 |
+| Constants | **73/75** | 58/75 |
+| Functions from their docstrings | 205/215 | **208/215** |
+| Tokens per session | **89k–232k (mean 137k)** | 116k–279k (mean 191k) |
+| Raw files read | none | as needed |
+
+Paired over the 10 sets, lvs minus graphify:
+- accuracy: +3.1 points (95% CI −2.7 to +9.0), a tie;
+- tokens: −54k per session (95% CI −74k to −34k), 28% fewer.
+
+graphify's graph has no nodes for constants, so its agents had to find them in the files.
+
+**The whole codebase from 4.6 KB.**
+
+| View | Right |
+|---|---|
+| **lvs map view** | **100/100** |
+| graphify report (first 4.6 KB) | 9/100 |
+
+graphify's report lists communities by concept ("Inference Proxy Runtime"), not by folder. Its agents often
+named the right component, but not where it lives, which is what the questions ask.
+
+**Footprint.**
+
+| | lvs | graphify |
+|---|---|---|
+| reef (14.5 MB of code) | **7.0 MB** store, index and map; rebuilds every file byte-exact | 45.6 MB `graph.json`; needs the raw files |
+| PRAXIST (11.9 MB of code) | **4.2 MB** | 21.4 MB |
+| What the agent reads first | **2.1 KB** map | 98 KB / 73 KB report |
+| Build, reef / PRAXIST | 129 s / 97 s | **27 s / 14 s** |
+| Languages | Python | **about 30**, plus docs, PDFs and images |
+
+**Notes.**
+- graphify agents sometimes bent the no-search rule, which can only have helped graphify:
+  - grep on lines they had already printed;
+  - a few pattern searches inside one file;
+  - one recursive grep;
+  - some attempts, which the harness blocked.
+- No lvs agent touched the raw code.
+- The questions were written for the 66-run bench, before graphify was in the picture. The architecture
+  questions ask where things live (folders), which suits a map of the folder structure.

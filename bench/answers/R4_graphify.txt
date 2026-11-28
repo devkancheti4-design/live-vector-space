@@ -1,0 +1,48 @@
+1. Reef is continual-learning infrastructure for self-improving agents: it serves requests, records the interactions, matches feedback, trains a recipe (weights or harness), evaluates the candidate and publishes accepted versions as snapshots — reef/__init__.py:1
+2. reef/record2sample (records to samples), then reef/sample2job (samples to job data) — reef/record2sample/__init__.py:1
+3. reef/harness/tasks (run_task: launch a rendered harness tree through a sandbox executor and read the trajectory back; part of reef/harness) — reef/harness/__init__.py:1
+4. reef/inference (serves saved weights on engines, with contracts and concrete backends) — reef/inference/__init__.py:1
+5. reef/storage (records, scenario commits, training samples, generated tasks) — reef/storage/__init__.py:1
+6. recipes/ (the cookbook tree: recipes/<method>/, beta methods under recipes/beta/<method>/) — recipes/__init__.py:1
+7. NOT DETERMINED (no size statistics in the graph or the files I read)
+8. reef/evaluation (candidate evaluators, selectors, publication policies and activation rules) — reef/evaluation/__init__.py:1
+9. reef/core (shared value types, contracts and root errors; bottom of the dependency graph) — reef/core/__init__.py:1
+10. The scenario (reef.scenario.Scenario: one runtime binding, trainer, artifact chain and store session) — reef/scenario/__init__.py:1
+11. reef/dispatcher (process-wide owner of every scenario and the worker threads that train them) — reef/dispatcher/__init__.py:1
+12. reef/artifact (snapshot chain: every publication an immutable snapshot) — reef/artifact/__init__.py:1
+13. reef/service (deploy starts/stops processes; aiohttp HTTP transport over the dispatcher) — reef/service/__init__.py:1
+14. First retry after 60 s, doubling each automatic retry (60*2^n), capped at 3600 s (1 hour) — reef/dispatcher/served.py:27,30,43
+15. 3600 seconds (one hour) between sweeps — reef/dispatcher/work_retention.py:18
+16. 256 (RECORD_PAGE_SIZE, per used_records call) — reef/storage/record_items.py:49
+17. 3 attempts (DEFAULT_GENERATION_ATTEMPTS) and 1800 s = 30 minutes in total (DEFAULT_GENERATION_DEADLINE_SECONDS) — reef/recipe/generated_tasks/processor.py:79
+18. 2 MiB (2*1024*1024 bytes, MAX_RECORDED_BYTES) — reef/harness/gateway.py:44
+19. Version 23 (POSTGRES_SCHEMA_VERSION) — reef/storage/postgres.py:45
+20. 7 days (7*24*3600.0 s, JOB_DIRECTORY_TTL_SECONDS) — reef/storage/data.py:523
+21. UNBOUND_WARN_INTERVAL_S = 300.0 seconds and UNBOUND_WARN_FLOOR = 8 sessions — recipes/openclawrl/judging.py:44
+22. FINISH_SECONDS = 420 — recipes/beta/autoenvscaling/author.py:59
+23. NOT FOUND — (unlocated)
+24. NOT FOUND — (unlocated)
+25. NOT FOUND — (unlocated)
+26. 1 (BATCH_SIZE = 1) — tests/reef_recipe/test_generated_tasks.py:122
+27. 32768 (REALIGN_THRESHOLD) — reef/train/task_rollouts.py:39
+28. INSTALL_TIMEOUT_S = 900.0 seconds (the version probe VERSION_TIMEOUT_S = 60.0) — reef/harness/tasks/vendor_install.py:42
+29. MAX_STEPS = 12 and MAX_RESULT_CHARS = 20_000 — reef/harness/runners/native/__init__.py:49
+30. 256 (MAX_JOBS_IN_FLIGHT) — reef/record2sample/generator/service.py:123
+31. NOT FOUND — (unlocated)
+32. NOT FOUND — (unlocated)
+33. 300.0 seconds (MAX_BACKGROUND_POLL_SECONDS) — reef/record2sample/service/worker.py:55
+34. NOT FOUND — (unlocated)
+35. SlimeFacts.default_start — reef/train/slime_backend/facts.py:181
+36. NOT FOUND — (unlocated)
+37. write_manifests — tutorials/semantic-router/qwen2.5/check.py:28
+38. reopen (abstract method of the evaluation store) — reef/storage/evaluations.py:159
+39. NOT FOUND — (unlocated)
+40. The function in reef/service/streaming.py whose docstring starts "Return terminal event(s) carrying a receipt" (name not read; signature ends with terminal: bytes, agent_record_id: str) — reef/service/streaming.py:152
+41. scenario_committed (Dispatcher method) — reef/dispatcher/dispatcher.py:501
+42. health (async handler of the remote inference server) — reef/inference/remote/server.py:326
+43. json_object — reef/train/harness_backend/workspace.py:126
+44. queue_requests (TrainingPipeline method) — reef/train/pipeline.py:338
+45. stats (property) — recipes/openclawrl/sessions.py:143
+46. scenario_committed (abstract method on the observer in the scenario registry module) — reef/scenario/registry.py:70
+47. job_running (Trainer property) — reef/train/trainer.py:377
+48. clip_ratio — tests/support/reference_algorithms/sao.py:49

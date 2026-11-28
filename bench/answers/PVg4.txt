@@ -1,0 +1,10 @@
+1. A research framework ("praxist") that runs autonomous AI agents in generation loops (PI/chair roles, frontier store, findings graph) to run experiments, scheduled across GPU resources, with usage telemetry and consent.
+2. unsure (possibly the RunPod Pod Management area, but no folder is named)
+3. unsure (possibly a Product Usage / Usage Event area, but no folder is named)
+4. unsure (possibly the Claude SDK / Codex SDK Runtime communities)
+5. unsure (possibly the Tool Server family, such as System Tools Server and Memory Tools Server)
+6. unsure
+7. unsure
+8. unsure (possibly a Rocket Controller PPO task, but not confirmed)
+9. unsure (possibly something in the Task Spec Configuration or Task Spec Entrypoints communities, but no file is named)
+10. unsure (possibly related to User Agreement CLI or Usage Consent Store, but no file is named)

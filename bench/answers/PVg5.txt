@@ -1,0 +1,10 @@
+1. An autonomous AI research-agent platform that runs experiment loops (agents propose, schedule and evaluate experiments on GPUs, record findings and a frontier of candidates, with run management, usage telemetry and reports).
+2. unsure (the view shows RunPod pod management and S3 hooks communities but gives no folder names)
+3. unsure (the view only shows product usage observer/CLI communities, not a folder name)
+4. unsure (the view mentions Claude SDK Runtime and Codex SDK Runtime communities, but no add-on family names)
+5. unsure (the view mentions tool server communities such as System Tools, Memory Tools and Literature Lookup, but no family name)
+6. unsure
+7. unsure
+8. unsure (possibly a rocket controller PPO task, but the view does not say)
+9. unsure
+10. unsure (the view has User Agreement CLI and Usage Consent Store communities but no file name)

@@ -62,3 +62,28 @@ most 20 at a time. Then grade (token totals are read from Claude Code's transcri
 ```bash
 BENCH=$PWD python3 $LVS/bench/tools/summarize.py
 ```
+
+## Head-to-head with graphify
+
+`h2h/` holds the graphify comparison in [MILESTONE.md](../MILESTONE.md#head-to-head-with-graphify-28-nov-2026):
+
+| File | What it is |
+|---|---|
+| `h2h/prompts.json`, `h2h/runs.json` | the 22 new runs' exact prompts, models and token totals |
+| `h2h/labels_reef.json`, `h2h/labels_praxist.json` | graphify's community names, as Claude gave them |
+| `h2h/make_label_prompts.py`, `h2h/apply_labels.py` | build graphify's own labeling prompts; save the names where graphify keeps them |
+| `h2h/summarize_h2h.py` | grades lvs and graphify side by side |
+| `answers/*_graphify.txt`, `answers/?Vg?.txt`, `answers/?1_map2.txt` | graphify's answers, its report view's answers, and two fresh lvs re-runs |
+
+Regrade it with `python3 bench/h2h/summarize_h2h.py`. To rebuild graphify's side, run these from the same
+bench folder:
+
+```bash
+python3 -m venv gvenv && gvenv/bin/pip install graphifyy==0.9.122
+gvenv/bin/graphify extract big/reef --code-only --out graphs/reef
+cp $LVS/bench/h2h/labels_reef.json graphs/reef/graphify-out/.graphify_labels.json
+gvenv/bin/graphify cluster-only graphs/reef --no-viz
+```
+
+Do the same for PRAXIST. Each report view is the first 4.6 KB of `graphify-out/GRAPH_REPORT.md`, whole lines
+only.

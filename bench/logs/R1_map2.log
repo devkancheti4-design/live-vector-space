@@ -1,0 +1,161 @@
+{"cmd": "files", "args": ["reef", 1], "bytes": 2508}
+{"cmd": "find", "args": ["Harbor's", "agent", "timeout"], "bytes": 1677}
+{"cmd": "find", "args": ["rollouts", "optimizer", "step"], "bytes": 1884}
+{"cmd": "find", "args": ["buckets", "conversations"], "bytes": 1106}
+{"cmd": "find", "args": ["Ceiling", "live", "sessions"], "bytes": 1599}
+{"cmd": "find", "args": ["control", "reply", "client", "reads"], "bytes": 2457}
+{"cmd": "find", "args": ["Scoring", "requests", "in", "flight"], "bytes": 2375}
+{"cmd": "get", "args": [6892], "bytes": 2418}
+{"cmd": "get", "args": [5520], "bytes": 352}
+{"cmd": "get", "args": [963], "bytes": 366}
+{"cmd": "get", "args": [6031], "bytes": 677}
+{"cmd": "get", "args": [7396], "bytes": 569}
+{"cmd": "find", "args": ["limit", "tree", "agent's", "command"], "bytes": 2520}
+{"cmd": "find", "args": ["rollouts", "each", "batch", "trains", "one", "step"], "bytes": 3488}
+{"cmd": "find", "args": ["session", "read", "repository's", "content", "longer"], "bytes": 3095}
+{"cmd": "find", "args": ["artifacts", "behind", "served", "train"], "bytes": 2491}
+{"cmd": "find", "args": ["Hugging", "Face", "Hub's", "limit"], "bytes": 2225}
+{"cmd": "find", "args": ["prompt-only", "cap", "tokenizer"], "bytes": 1590}
+{"cmd": "find", "args": ["waiting", "future", "re-checks", "executor"], "bytes": 1947}
+{"cmd": "find", "args": ["counters", "finished", "request", "metrics"], "bytes": 2184}
+{"cmd": "find", "args": ["trial_timeout_s", "says", "nothing"], "bytes": 1806}
+{"cmd": "find", "args": ["ctx.log", "event", "serialized", "characters"], "bytes": 2560}
+{"cmd": "get", "args": [2963], "bytes": 1668}
+{"cmd": "get", "args": [881], "bytes": 704}
+{"cmd": "get", "args": [3234], "bytes": 164}
+{"cmd": "get", "args": [15731], "bytes": 2280}
+{"cmd": "get", "args": [529], "bytes": 193}
+{"cmd": "get", "args": [3821], "bytes": 1023}
+{"cmd": "find", "args": ["rollouts", "one", "optimizer", "step:"], "bytes": 2328}
+{"cmd": "find", "args": ["kept", "longer", "than", "other", "results"], "bytes": 3010}
+{"cmd": "find", "args": ["directly", "in", "one", "directory", "of", "a", "task"], "bytes": 3860}
+{"cmd": "find", "args": ["trainable", "until", "it", "ends"], "bytes": 2456}
+{"cmd": "get", "args": [3821], "bytes": 1023}
+{"cmd": "get", "args": [277], "bytes": 632}
+{"cmd": "get", "args": [16304], "bytes": 404}
+{"cmd": "get", "args": [6639], "bytes": 988}
+{"cmd": "find", "args": ["each", "batch", "here", "trains"], "bytes": 2338}
+{"cmd": "find", "args": ["The", "rollouts", "in", "one", "optimizer", "step", "--in recipes"], "bytes": 3488}
+{"cmd": "find", "args": ["trains", "as", "one", "step", "rollouts"], "bytes": 2878}
+{"cmd": "find", "args": ["GLOBAL_BATCH_SIZE", "ROLLOUTS_PER_STEP"], "bytes": 759}
+{"cmd": "find", "args": ["step:", "each", "batch"], "bytes": 1780}
+{"cmd": "find", "args": ["ROLLOUTS_PER_BATCH", "BATCH_ROLLOUTS", "STEP_ROLLOUTS", "BATCH_SIZE"], "bytes": 2091}
+{"cmd": "get", "args": [1240, 1241, 1242, 1243, 1244, 1245, 1246, 1247, 1248, 1249, 1250, 1251, 1252], "bytes": 14592}
+{"cmd": "find", "args": ["trains", "as", "one", "step", "--in tests"], "bytes": 2821}
+{"cmd": "find", "args": ["BATCH", "rollouts", "--in tests/support"], "bytes": 1037}
+{"cmd": "find", "args": ["optimizer", "--in tests/support"], "bytes": 48}
+{"cmd": "find", "args": ["optimizer", "step", "--in reef"], "bytes": 1072}
+{"cmd": "find", "args": ["optimizer", "step", "--in tests"], "bytes": 1074}
+{"cmd": "find", "args": ["optimizer", "step", "--in recipes"], "bytes": 1024}
+{"cmd": "find", "args": ["one", "optimizer", "step:", "each", "batch", "here"], "bytes": 3494}
+{"cmd": "find", "args": ["step:"], "bytes": 1890}
+{"cmd": "find", "args": ["retry", "backoff", "serving", "--in reef/service"], "bytes": 1567}
+{"cmd": "find", "args": ["RETRY", "BACKOFF"], "bytes": 1092}
+{"cmd": "find", "args": ["cleanup", "interval", "finished", "--in reef"], "bytes": 1658}
+{"cmd": "find", "args": ["MAX_RECORDS", "READ_LIMIT"], "bytes": 1240}
+{"cmd": "find", "args": ["attempts", "generation", "budget", "tasks", "--in reef"], "bytes": 2220}
+{"cmd": "find", "args": ["gateway", "reply", "records", "keeps"], "bytes": 2472}
+{"cmd": "find", "args": ["schema", "version", "postgres", "records"], "bytes": 2275}
+{"cmd": "find", "args": ["orphan", "data", "folder", "job", "kept"], "bytes": 2355}
+{"cmd": "get", "args": [6010], "bytes": 4770}
+{"cmd": "get", "args": [6068], "bytes": 5692}
+{"cmd": "get", "args": [2922], "bytes": 1706}
+{"cmd": "get", "args": [4744], "bytes": 359}
+{"cmd": "get", "args": [6354], "bytes": 3103}
+{"cmd": "find", "args": ["POSTGRES_SCHEMA_VERSION"], "bytes": 226}
+{"cmd": "find", "args": ["work_retention", "interval_seconds", "--in reef"], "bytes": 1219}
+{"cmd": "find", "args": ["RETENTION"], "bytes": 2010}
+{"cmd": "find", "args": ["unused", "job", "data", "folder", "store"], "bytes": 2934}
+{"cmd": "find", "args": ["serving", "start", "failed", "retry", "seconds", "--in reef/inference"], "bytes": 2966}
+{"cmd": "find", "args": ["ctx", "max_retry", "restart", "delay"], "bytes": 2086}
+{"cmd": "find", "args": ["capture", "limit", "reply", "gateway", "bytes"], "bytes": 2643}
+{"cmd": "get", "args": [2805], "bytes": 3326}
+{"cmd": "get", "args": [6251], "bytes": 2839}
+{"cmd": "get", "args": [6247], "bytes": 4719}
+{"cmd": "get", "args": [2922], "bytes": 1706}
+{"cmd": "get", "args": [6245], "bytes": 180}
+{"cmd": "get", "args": [6246], "bytes": 7715}
+{"cmd": "get", "args": [6248], "bytes": 2751}
+{"cmd": "get", "args": [6249], "bytes": 1970}
+{"cmd": "get", "args": [6250], "bytes": 3226}
+{"cmd": "get", "args": [6251], "bytes": 2839}
+{"cmd": "find", "args": ["JOB_DIRECTORY_TTL_SECONDS"], "bytes": 1592}
+{"cmd": "find", "args": ["EndedWorkSweeper", "interval_seconds"], "bytes": 1213}
+{"cmd": "get", "args": [2806, 2807, 2808], "bytes": 12547}
+{"cmd": "get", "args": [2807], "bytes": 4116}
+{"cmd": "get", "args": [2808], "bytes": 2935}
+{"cmd": "get", "args": [2809], "bytes": 4342}
+{"cmd": "get", "args": [2921], "bytes": 3138}
+{"cmd": "find", "args": ["SWEEP_INTERVAL_SECONDS"], "bytes": 341}
+{"cmd": "find", "args": ["restart_backoff_seconds", "max"], "bytes": 1097}
+{"cmd": "find", "args": ["RESTART_BACKOFF", "BACKOFF_S", "MAX_BACKOFF", "BACKOFF_CAP"], "bytes": 1555}
+{"cmd": "find", "args": ["reads", "at", "most", "records", "per", "call", "--in reef/storage"], "bytes": 2761}
+{"cmd": "get", "args": [6068], "bytes": 5692}
+{"cmd": "find", "args": ["retry_delay"], "bytes": 837}
+{"cmd": "find", "args": ["RETRY_DELAY", "RETRY_MAX", "RETRY_INITIAL"], "bytes": 836}
+{"cmd": "get", "args": [2881], "bytes": 516}
+{"cmd": "find", "args": ["FIRST_RETRY_DELAY_SECONDS", "MAX_RETRY_DELAY_SECONDS"], "bytes": 707}
+{"cmd": "find", "args": ["most", "record", "items", "read", "call", "limit", "--in reef/storage"], "bytes": 2845}
+{"cmd": "find", "args": ["MAX_READ", "READ_ITEMS", "MAX_ITEMS", "ITEM_LIMIT", "READ_BATCH"], "bytes": 2809}
+{"cmd": "find", "args": ["reply", "bytes", "kept", "gateway", "--in recipes"], "bytes": 2217}
+{"cmd": "get", "args": [6246], "bytes": 7715}
+{"cmd": "get", "args": [6365], "bytes": 663}
+{"cmd": "get", "args": [6366], "bytes": 215}
+{"cmd": "get", "args": [6367], "bytes": 696}
+{"cmd": "get", "args": [6368], "bytes": 150}
+{"cmd": "get", "args": [6369], "bytes": 472}
+{"cmd": "get", "args": [6392], "bytes": 2593}
+{"cmd": "get", "args": [6393], "bytes": 1472}
+{"cmd": "find", "args": ["MAX_QUERY_LIMIT"], "bytes": 1621}
+{"cmd": "get", "args": [6368, 6392], "bytes": 2743}
+{"cmd": "get", "args": [6246], "bytes": 7715}
+{"cmd": "find", "args": ["#:", "reply", "gateway", "records"], "bytes": 1940}
+{"cmd": "find", "args": ["gateway", "model", "reply", "kept", "most", "--in reef"], "bytes": 1976}
+{"cmd": "find", "args": ["agent", "local", "gateway", "records", "--in reef/harness"], "bytes": 1983}
+{"cmd": "get", "args": [3429], "bytes": 294}
+{"cmd": "find", "args": ["Persist", "existing", "inference", "report", "ordinary", "admission"], "bytes": 3503}
+{"cmd": "find", "args": ["Previews", "client", "requests", "readiness", "previews", "starts"], "bytes": 3745}
+{"cmd": "find", "args": ["Fetch", "version", "remote", "commit", "id"], "bytes": 2634}
+{"cmd": "find", "args": ["composite", "harness", "recipe", "config", "recipe", "live", "objects"], "bytes": 3754}
+{"cmd": "find", "args": ["BASE_FILE", "to_dict", "ValueError"], "bytes": 1916}
+{"cmd": "find", "args": ["candidate", "privately", "without", "Docker", "ownership", "snapshot", "version"], "bytes": 4355}
+{"cmd": "find", "args": ["Start", "inference", "component", "host", "inference.remote", "section"], "bytes": 3730}
+{"cmd": "get", "args": [5617], "bytes": 2683}
+{"cmd": "get", "args": [13755], "bytes": 3390}
+{"cmd": "get", "args": [2303], "bytes": 4533}
+{"cmd": "get", "args": [6001], "bytes": 3717}
+{"cmd": "get", "args": [5867], "bytes": 2312}
+{"cmd": "get", "args": [2303, 6001, 5867, 5617, 13755], "bytes": 16635}
+{"cmd": "get", "args": [2303], "bytes": 4533}
+{"cmd": "get", "args": [2253, 2255], "bytes": 4247}
+{"cmd": "find", "args": ["live", "objects", "test", "deployment", "trains", "weights", "training", "component", "facts"], "bytes": 5248}
+{"cmd": "find", "args": ["Nothing", "install", "image", "carries", "runner", "split"], "bytes": 3952}
+{"cmd": "find", "args": ["Make", "samples", "records", "trainer", "component", "scenario", "not", "used", "store"], "bytes": 5021}
+{"cmd": "find", "args": ["Services", "valid", "commands", "unique", "names", "checked", "before", "process", "starts"], "bytes": 5448}
+{"cmd": "find", "args": ["Answer", "RPCs", "owner", "sends", "None", "stop", "request"], "bytes": 4109}
+{"cmd": "find", "args": ["harness", "recipe", "trainer", "one", "job", "each", "scored", "report", "idle"], "bytes": 5146}
+{"cmd": "get", "args": [1627], "bytes": 1429}
+{"cmd": "get", "args": [5199], "bytes": 4275}
+{"cmd": "get", "args": [5838], "bytes": 3960}
+{"cmd": "get", "args": [3194], "bytes": 541}
+{"cmd": "get", "args": [14768], "bytes": 499}
+{"cmd": "get", "args": [16475], "bytes": 934}
+{"cmd": "find", "args": ["composite", "harness", "recipe", "config", "recipe", "live", "objects", "jobs"], "bytes": 4391}
+{"cmd": "get", "args": [11776], "bytes": 991}
+{"cmd": "get", "args": [5199], "bytes": 4275}
+{"cmd": "get", "args": [6392], "bytes": 2593}
+{"cmd": "find", "args": ["ROLLOUTS", "STEP", "--in tests"], "bytes": 1277}
+{"cmd": "find", "args": ["Slime", "batch", "step", "rollouts", "trains", "--in tests"], "bytes": 3093}
+{"cmd": "find", "args": ["optimizer", "step:", "--in tests/smoke"], "bytes": 661}
+{"cmd": "find", "args": ["STEP_SIZE"], "bytes": 2015}
+{"cmd": "find", "args": ["ROLLOUTS_PER_OPTIMIZER_STEP", "OPTIMIZER_STEP_ROLLOUTS", "STEP_ROLLOUT_COUNT"], "bytes": 1529}
+{"cmd": "find", "args": ["here", "batch", "optimizer", "--in tests/recipes"], "bytes": 1242}
+{"cmd": "find", "args": ["one", "step:", "here", "--in tests/slime_backend"], "bytes": 1182}
+{"cmd": "find", "args": ["STEP_SIZE"], "bytes": 2015}
+{"cmd": "find", "args": ["optimizer", "step", "--in tests/slime_backend"], "bytes": 1188}
+{"cmd": "find", "args": ["optimizer", "step", "--in tests/recipes"], "bytes": 1105}
+{"cmd": "find", "args": ["optimizer", "step", "--in tests/support"], "bytes": 661}
+{"cmd": "find", "args": ["optimizer", "step", "--in tests/train"], "bytes": 964}
+{"cmd": "get", "args": [17454], "bytes": 300}
+{"cmd": "get", "args": [6639], "bytes": 988}
+{"cmd": "get", "args": [6247], "bytes": 4719}

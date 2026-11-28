@@ -6,7 +6,7 @@ import json
 import os
 import re
 
-SUB = os.environ.get("TRANSCRIPTS", os.path.expanduser("~/.claude/projects/*/subagents/agent-*.jsonl"))
+SUB = os.environ.get("TRANSCRIPTS", os.path.expanduser("~/.claude/projects/*/*/subagents/agent-*.jsonl"))
 TAG = re.compile(r"answers/([A-Za-z0-9_]+)\.txt")
 
 

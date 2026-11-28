@@ -1,0 +1,10 @@
+1. It appears to be a platform ("reef") for training and improving AI agents and models: it records agent runs, turns them into training data, runs training recipes, serves and evaluates the resulting weights, and manages the state.
+2. unsure
+3. unsure
+4. unsure
+5. unsure
+6. unsure
+7. unsure
+8. unsure
+9. unsure
+10. unsure (possibly the scenario, but the view does not say)

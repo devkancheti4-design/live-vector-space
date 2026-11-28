@@ -1,0 +1,10 @@
+1. Reef appears to be a platform that runs agents in harnesses, records their sessions, trains models on them with many training recipes (SAO, SDFT, GEPA, OPD, etc.), serves the trained weights through inference, and evaluates candidates before promoting them.
+2. unsure
+3. unsure
+4. unsure
+5. unsure
+6. unsure
+7. unsure
+8. unsure
+9. unsure
+10. Scenario (best guess)

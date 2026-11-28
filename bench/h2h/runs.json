@@ -1,0 +1,90 @@
+{
+ "P1_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 196619
+ },
+ "P1_map2": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 123740
+ },
+ "P2_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 145368
+ },
+ "P3_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 160422
+ },
+ "P4_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 115614
+ },
+ "P5_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 173209
+ },
+ "PVg1": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 57389
+ },
+ "PVg2": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 57140
+ },
+ "PVg3": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 57073
+ },
+ "PVg4": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 57112
+ },
+ "PVg5": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 57284
+ },
+ "R1_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 206694
+ },
+ "R1_map2": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 114287
+ },
+ "R2_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 226154
+ },
+ "R3_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 198907
+ },
+ "R4_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 205902
+ },
+ "R5_graphify": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 279142
+ },
+ "RVg1": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 57062
+ },
+ "RVg2": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 57054
+ },
+ "RVg3": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 56999
+ },
+ "RVg4": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 56912
+ },
+ "RVg5": {
+  "model": "claude-sonnet-5-5",
+  "tokens": 57010
+ }
+}

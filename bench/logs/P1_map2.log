@@ -1,0 +1,145 @@
+{"cmd": "files", "args": ["praxist/praxist", 1], "bytes": 1464}
+{"cmd": "files", "args": ["praxist/praxist/plugins", 1], "bytes": 1135}
+{"cmd": "files", "args": ["examples", 1], "bytes": 3939}
+{"cmd": "files", "args": ["scripts", 1], "bytes": 1215}
+{"cmd": "find", "args": ["resolved dataset metadata"], "bytes": 2411}
+{"cmd": "find", "args": ["registry entry under its run lock"], "bytes": 2199}
+{"cmd": "find", "args": ["registry run_id or run directory"], "bytes": 2297}
+{"cmd": "find", "args": ["canonical filename for a finding"], "bytes": 2021}
+{"cmd": "find", "args": ["non-conflicting source coordinates"], "bytes": 1842}
+{"cmd": "find", "args": ["agenda target token"], "bytes": 2632}
+{"cmd": "find", "args": ["bundled or registry-backed"], "bytes": 1545}
+{"cmd": "find", "args": ["packaging a run deliverable"], "bytes": 2320}
+{"cmd": "find", "args": ["stable ordering for human"], "bytes": 2013}
+{"cmd": "find", "args": ["model provider adapter for a registry"], "bytes": 2067}
+{"cmd": "find", "args": ["non-conflicting"], "bytes": 184}
+{"cmd": "find", "args": ["metadata-bearing"], "bytes": 1978}
+{"cmd": "find", "args": ["registry-backed"], "bytes": 1443}
+{"cmd": "find", "args": ["relay installed beside"], "bytes": 1948}
+{"cmd": "find", "args": ["passive fin"], "bytes": 2055}
+{"cmd": "find", "args": ["four-PI"], "bytes": 414}
+{"cmd": "find", "args": ["gpu_hours"], "bytes": 2038}
+{"cmd": "find", "args": ["maturity policy"], "bytes": 1914}
+{"cmd": "find", "args": ["dataset_metadata", "--in praxist"], "bytes": 1828}
+{"cmd": "find", "args": ["finding_filename", "--in praxist"], "bytes": 318}
+{"cmd": "find", "args": ["agenda_target", "--in praxist"], "bytes": 1605}
+{"cmd": "find", "args": ["BudgetPolicy plugin", "--in praxist"], "bytes": 1692}
+{"cmd": "find", "args": ["model_provider_for", "--in praxist"], "bytes": 1731}
+{"cmd": "find", "args": ["maturity_policy_defaults", "--in praxist"], "bytes": 1443}
+{"cmd": "find", "args": ["openrouter", "--in praxist"], "bytes": 1638}
+{"cmd": "find", "args": ["relay", "--in praxist"], "bytes": 1907}
+{"cmd": "find", "args": ["landing gates", "--in praxist"], "bytes": 1495}
+{"cmd": "find", "args": ["phase_corrected_safe_rate", "--in praxist"], "bytes": 1761}
+{"cmd": "find", "args": ["pid", "--in praxist"], "bytes": 1750}
+{"cmd": "find", "args": ["Write", "resolved", "dataset", "metadata", "task", "template"], "bytes": 3322}
+{"cmd": "find", "args": ["Classify", "optionally", "remove", "registry", "entry", "run", "lock"], "bytes": 3159}
+{"cmd": "find", "args": ["Resolve", "target", "registry", "run_id", "run", "directory"], "bytes": 2965}
+{"cmd": "find", "args": ["non-conflicting", "source", "coordinates", "result", "artifact"], "bytes": 2936}
+{"cmd": "find", "args": ["Resolve", "agenda", "target", "token", "metadata-bearing", "surfaces"], "bytes": 3702}
+{"cmd": "find", "args": ["bundled", "registry-backed", "BudgetPolicy", "implementation", "plugin", "reference"], "bytes": 3292}
+{"cmd": "find", "args": ["Serialize", "manifest", "stable", "ordering", "human", "inspection"], "bytes": 3713}
+{"cmd": "find", "args": ["Return", "model", "provider", "adapter", "registry", "plugin", "reference"], "bytes": 4010}
+{"cmd": "find", "args": ["model", "provider", "adapter", "registry", "plugin", "reference", "--in praxist/core/modeling.py"], "bytes": 2227}
+{"cmd": "find", "args": ["Resolve", "target", "registry", "run_id", "--in praxist/cli"], "bytes": 1776}
+{"cmd": "find", "args": ["Run", "no", "findings", "directory", "produces", "warning", "--in tests"], "bytes": 3130}
+{"cmd": "find", "args": ["Resolve", "source", "generation", "persisted", "Gem", "sidecar"], "bytes": 3580}
+{"cmd": "find", "args": ["compact", "provenance", "without", "changing", "legacy", "result", "semantics"], "bytes": 4970}
+{"cmd": "find", "args": ["Delete", "state", "only", "while", "holding", "same", "slot", "observer"], "bytes": 3958}
+{"cmd": "find", "args": ["empty", "findings", "dir", "does", "not", "block", "shared_findings", "fallback"], "bytes": 4905}
+{"cmd": "find", "args": ["scheduler-owned", "groups", "bound", "live", "launcher", "identity"], "bytes": 3445}
+{"cmd": "find", "args": ["Locate", "relay", "installed", "beside", "Praxist", "before", "consulting", "PATH"], "bytes": 3921}
+{"cmd": "find", "args": ["warning", "findings", "directory", "no", "--in tests/unit/test_system_tools.py"], "bytes": 2095}
+{"cmd": "find", "args": ["scheduler-owned", "groups", "launcher", "identity", "--in praxist"], "bytes": 2089}
+{"cmd": "find", "args": ["Regime-gated", "passive", "fin", "LIFT", "scale", "deployability"], "bytes": 4710}
+{"cmd": "find", "args": ["Manifest", "entrypoint", "OpenRouter", "model-provider", "adapter"], "bytes": 3085}
+{"cmd": "find", "args": ["Drop", "entries", "pid", "no", "longer", "alive", "started_at", "older"], "bytes": 4762}
+{"cmd": "find", "args": ["Return", "runs", "whose", "status", "file", "changed", "active-run", "window"], "bytes": 4589}
+{"cmd": "find", "args": ["Copy", "skill", "directory", "replacing", "existing", "Praxist-managed"], "bytes": 3239}
+{"cmd": "find", "args": ["Infer", "canonical", "QD", "labels", "retaining", "raw", "labels", "reasons"], "bytes": 5567}
+{"cmd": "find", "args": ["Remove", "only", "skill", "entries", "proven", "Praxist-managed"], "bytes": 3292}
+{"cmd": "find", "args": ["Bind", "evaluation", "tool", "server", "stdin", "stdout", "run", "until", "EOF"], "bytes": 5302}
+{"cmd": "find", "args": ["Convert", "elapsed", "wall-clock", "time", "GPU", "count", "gpu_hours", "accounting", "units"], "bytes": 5395}
+{"cmd": "find", "args": ["Render", "choices", "defaults", "next", "to", "parser-owned", "help", "text"], "bytes": 3849}
+{"cmd": "find", "args": ["compact", "maturity", "policy", "defaults", "--in praxist"], "bytes": 2087}
+{"cmd": "find", "args": ["fake", "four-PI", "topology", "spec", "rocket_8e_panel"], "bytes": 2553}
+{"cmd": "find", "args": ["Standard", "landing", "gates", "evaluator", "phase_corrected_safe_rate", "not", "change"], "bytes": 4120}
+{"cmd": "find", "args": ["phase_corrected_safe_rate", "gates"], "bytes": 1317}
+{"cmd": "get", "args": [595], "bytes": 248}
+{"cmd": "get", "args": [1114], "bytes": 1573}
+{"cmd": "get", "args": [1447], "bytes": 744}
+{"cmd": "get", "args": [1305], "bytes": 2375}
+{"cmd": "get", "args": [9218], "bytes": 2787}
+{"cmd": "get", "args": [9223], "bytes": 3079}
+{"cmd": "get", "args": [1447, 9218, 9223], "bytes": 6610}
+{"cmd": "get", "args": [1304, 1305, 1306, 1307, 1308], "bytes": 3558}
+{"cmd": "find", "args": ["Return", "scheduler-owned", "groups", "bound", "live", "launcher", "identity", "--in praxist/cli"], "bytes": 3537}
+{"cmd": "find", "args": ["scheduler", "groups", "launcher", "identity", "live", "--in praxist/cli/stop.py"], "bytes": 2238}
+{"cmd": "find", "args": ["verified", "scheduler", "entries", "launcher"], "bytes": 2023}
+{"cmd": "get", "args": [1309, 1310, 1311, 1312, 1313, 1314], "bytes": 4114}
+{"cmd": "find", "args": ["launcher", "--in praxist/cli/stop.py"], "bytes": 468}
+{"cmd": "find", "args": ["scheduler", "groups", "launcher", "bound", "live", "--in praxist/plugins"], "bytes": 3411}
+{"cmd": "find", "args": ["launcher_identity", "scheduler_groups"], "bytes": 702}
+{"cmd": "get", "args": [3625], "bytes": 1242}
+{"cmd": "get", "args": [3625], "bytes": 1242}
+{"cmd": "find", "args": ["cohort_size", "top_k_survivors", "default", "--in praxist/core/run_config.py"], "bytes": 927}
+{"cmd": "find", "args": ["max_runtime_seconds", "auto", "mode", "default"], "bytes": 2183}
+{"cmd": "find", "args": ["billing", "retry", "wait", "seconds"], "bytes": 2119}
+{"cmd": "find", "args": ["max_jobs_per_gpu"], "bytes": 1866}
+{"cmd": "find", "args": ["memory", "warn", "kill", "fraction"], "bytes": 2645}
+{"cmd": "find", "args": ["baseline", "cache", "stale", "days"], "bytes": 2162}
+{"cmd": "find", "args": ["chunk", "chars", "tool", "result", "split"], "bytes": 2810}
+{"cmd": "get", "args": [1685], "bytes": 215}
+{"cmd": "find", "args": ["DEFAULT_FULL_AUTO_MAX_RUNTIME_SECONDS"], "bytes": 647}
+{"cmd": "find", "args": ["DEFAULT_CHUNK_CHARS"], "bytes": 364}
+{"cmd": "find", "args": ["DEFAULT_MAX_JOBS_PER_GPU", "max_jobs_per_gpu", "jobs_per_gpu"], "bytes": 1589}
+{"cmd": "find", "args": ["MEMORY_WARN", "MEMORY_KILL"], "bytes": 1220}
+{"cmd": "find", "args": ["STALE_DAYS", "baseline", "stale_after_days"], "bytes": 1860}
+{"cmd": "get", "args": [3399], "bytes": 442}
+{"cmd": "get", "args": [1684], "bytes": 235}
+{"cmd": "find", "args": ["DEFAULT_COHORT_SIZE"], "bytes": 385}
+{"cmd": "find", "args": ["gpu", "jobs", "share", "slots", "per", "GPU", "default", "--in praxist/plugins/workflow_stages/research_loop/backend/gpu_governor.py"], "bytes": 2959}
+{"cmd": "find", "args": ["rss", "limit", "warning", "shutdown", "--in praxist/plugins/workflow_stages/research_loop"], "bytes": 2054}
+{"cmd": "get", "args": [4166], "bytes": 251}
+{"cmd": "find", "args": ["memory_limit", "warn_fraction", "kill_fraction", "--in praxist"], "bytes": 1471}
+{"cmd": "find", "args": ["cgroup", "memory", "warn", "kill", "ratio", "--in praxist/core"], "bytes": 1239}
+{"cmd": "find", "args": ["memory_limit_warn_fraction", "memory_limit_kill_fraction", "memory_warn", "memory_kill", "--in praxist/task_spec.py"], "bytes": 1952}
+{"cmd": "find", "args": ["launch_guard", "memory", "warn", "kill", "--in praxist/task_spec.py"], "bytes": 1479}
+{"cmd": "find", "args": ["rss_limit_fraction", "mem_warn_frac"], "bytes": 1287}
+{"cmd": "find", "args": ["memory", "--in praxist/core/execution_guards.py"], "bytes": 64}
+{"cmd": "find", "args": ["oom"], "bytes": 1582}
+{"cmd": "find", "args": ["MEMORY_WARN_PCT", "RAM_WARN_RATIO", "SOFT_LIMIT", "--in praxist/infrastructure"], "bytes": 729}
+{"cmd": "find", "args": ["ram", "--in praxist"], "bytes": 195}
+{"cmd": "find", "args": ["MemoryMax", "memory.max", "rlimit", "RLIMIT_AS", "--in praxist"], "bytes": 613}
+{"cmd": "find", "args": ["memory_warn_threshold", "memory_kill_threshold"], "bytes": 1106}
+{"cmd": "find", "args": ["WARN_RATIO", "KILL_RATIO", "WARN_FRACTION", "KILL_FRACTION", "WARN_AT", "KILL_AT", "--in praxist"], "bytes": 2858}
+{"cmd": "find", "args": ["memory_bytes", "mem_limit", "rss", "--in praxist/plugins/workflow_stages/research_loop"], "bytes": 1341}
+{"cmd": "find", "args": ["percent", "threshold", "warn", "terminate", "memory", "host", "--in praxist/plugins/workflow_stages/research_loop/backend/experiment_scheduler.py"], "bytes": 2799}
+{"cmd": "find", "args": ["memory_pressure"], "bytes": 2255}
+{"cmd": "find", "args": ["total_memory", "available_memory", "MemAvailable", "meminfo", "--in praxist"], "bytes": 1797}
+{"cmd": "find", "args": ["_WARN_", "_KILL_", "--in praxist/plugins/workflow_stages/research_loop"], "bytes": 1412}
+{"cmd": "find", "args": ["memory_limit_gb", "limit_mb", "memory_limit", "--in praxist/plugins/tools"], "bytes": 1261}
+{"cmd": "find", "args": ["usage_ratio", "warn_ratio", "hard_ratio", "--in praxist/plugins/workflow_stages"], "bytes": 2000}
+{"cmd": "find", "args": ["memory", "--in praxist/plugins/workflow_stages/research_loop/backend/tools/training_timeout.py"], "bytes": 111}
+{"cmd": "find", "args": ["memory", "warn", "kill", "--in praxist/plugins/workflow_stages/research_loop/backend/tools"], "bytes": 1539}
+{"cmd": "find", "args": ["memory", "--in praxist/infrastructure"], "bytes": 54}
+{"cmd": "find", "args": ["memory", "--in praxist/plugins/workflow_stages/research_loop/backend/resource_scheduler.py"], "bytes": 2091}
+{"cmd": "find", "args": ["memory_warn", "memory_kill", "warn_pct", "kill_pct", "--in praxist/plugins/workflow_stages/research_loop/backend/resource_scheduler.py"], "bytes": 2077}
+{"cmd": "find", "args": ["MEMORY", "--in praxist/plugins/workflow_stages/research_loop/backend/agent.py"], "bytes": 1878}
+{"cmd": "find", "args": ["context_window", "warn", "--in praxist/plugins/agent_runtimes"], "bytes": 1083}
+{"cmd": "get", "args": [4509], "bytes": 3679}
+{"cmd": "find", "args": ["hard_kill", "soft_warn", "memory_limit_pct", "mem_pct", "--in praxist/core"], "bytes": 1907}
+{"cmd": "find", "args": ["0.8", "0.9", "0.95", "0.85", "--in praxist/core"], "bytes": 169}
+{"cmd": "find", "args": ["memory", "--in praxist/plugins/agent_runtimes"], "bytes": 2213}
+{"cmd": "find", "args": ["memory_fraction", "mem_frac", "MEMORY_LIMIT", "--in praxist"], "bytes": 1551}
+{"cmd": "find", "args": ["memory", "--in praxist/task_spec.py"], "bytes": 660}
+{"cmd": "get", "args": [759], "bytes": 550}
+{"cmd": "find", "args": ["warn", "kill", "--in praxist/plugins/workflow_stages/research_loop/backend/tools/training_timeout.py"], "bytes": 872}
+{"cmd": "get", "args": [5615], "bytes": 2985}
+{"cmd": "find", "args": ["memory", "--in templates"], "bytes": 795}
+{"cmd": "find", "args": ["memory", "--in praxist/core/budget.py"], "bytes": 54}
+{"cmd": "find", "args": ["memory", "--in praxist/plugins/budget_policies"], "bytes": 63}
+{"cmd": "find", "args": ["memory", "--in praxist/plugins/graph_maintainers"], "bytes": 170}
+{"cmd": "find", "args": ["Copy", "one", "skill", "directory", "replacing", "existing", "Praxist-managed", "directory", "--in praxist/cli/install_skills.py"], "bytes": 3290}
+{"cmd": "find", "args": ["Copy", "--in praxist/cli/_setup_common.py"], "bytes": 115}
+{"cmd": "get", "args": [962], "bytes": 2902}
+{"cmd": "get", "args": [846], "bytes": 289}

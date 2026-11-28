@@ -1,0 +1,10 @@
+1. An autonomous research-agent platform (praxist) that runs AI agents (Claude/Codex SDK) in experiment loops with GPU scheduling, findings/frontier stores, and usage telemetry.
+2. unsure (possibly the RunPod pod management area, but no folder names are given)
+3. unsure (the Product Usage Observer / Product Usage CLI communities suggest it, but no folder name is given)
+4. unsure (possibly Claude SDK Runtime / Codex SDK Runtime, but no add-on family name is given)
+5. unsure (possibly the Tool Server communities, but no add-on family name is given)
+6. unsure
+7. unsure
+8. unsure (Rocket Controller PPO may be an example task, but this is not confirmed)
+9. unsure
+10. unsure (a User Agreement CLI exists, but no file name is given)

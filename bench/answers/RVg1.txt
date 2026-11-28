@@ -1,0 +1,10 @@
+1. Reef: a platform that runs agents, records their trajectories, trains models (LoRA/full-weight, SDPO/GEPA/SAO/OPD etc. recipes) from them, evaluates candidates and serves the trained weights (inferred from community names only).
+2. unsure (folder names not shown; hubs hint at session/trajectory readers and task/sample generation)
+3. unsure (hubs suggest a harness, but no folder name is shown)
+4. unsure (hubs suggest an inference/serving runtime, but no folder name is shown)
+5. unsure (hubs suggest record/data store, but no folder name is shown)
+6. unsure (hubs suggest a recipes area, but no folder path is shown)
+7. unsure
+8. unsure (hubs suggest candidate evaluation and selection, but no folder name is shown)
+9. unsure
+10. unsure (possibly a scenario or snapshot, but not stated)
